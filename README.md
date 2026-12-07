@@ -26,6 +26,8 @@
 
 ### Welcome to Device Killer
 
+<img src="assets/screenshot1.png">
+
 It is worth noting that this is for recreational purposes and should, under no circumstances, be used to actually destroy an operating system.
 
 Device Killer offers a variety of operating system options for carrying out a targeted attack; simply choose the architecture you wish to exploit and follow the instructions provided on each page.
@@ -36,13 +38,10 @@ Once again, should you wish to test it, do not use it with the intent of causing
 
 ## Android
 
+<img src="assets/screenshot2.png">
+
 Finally, after some time on hold, the Android portion is complete.
 
 It covers simple modifications—ranging from searching for apps to customizing the screen.
 
 Enjoy!
-
-<img src="assets/screenshot1.png">
-<br>
-<br>
-<img src="assets/screenshot2.png">
